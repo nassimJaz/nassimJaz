@@ -1,5 +1,5 @@
 <h1 align="center">Bonjour 👋 ! Je m'appelle Nassim 🔥</h1>
-<h3 align="center">Étudiant · Full-Stack & AI Developpeur · EPF 4A </h3>
+<h3 align="center">Étudiant · Full-Stack & AI Developpeur · EPF 5A </h3>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Focus-Programmation%20fonctionnelle%20%26%20apprentissage%20DevOps-blue" alt="Focus: Programmation fonctionnelle & apprentissage DevOps">
