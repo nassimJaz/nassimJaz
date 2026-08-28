@@ -6,9 +6,9 @@
 </div>
 
 ## 🧑‍💻 À propos de moi
-🎓 Étudiant en 4A à **EPF Paris**, majeure **Systèmes Numériques Intelligents**  
+🎓 Étudiant en 5A à **EPF Paris**, majeure **Systèmes Numériques Intelligents** spécialisé en **IA & Cloud Computing**  
 💻 Full-Stack Developer avec solides bases backend  
-🧠 Passionné par l'Intelligence Artificielle et les projets ML / DevOps  
+🧠 Passionné par l'Intelligence Artificielle et les projets IA / DevOps  
 🔍 Membre du pôle S.I de la Junior Entreprise **EPF Projets** : suivi d’études et développement d’outils internes  
 
 Passionné par l'Intelligence Artificielle et le développement full-stack, toujours prêt à apprendre et à relever de nouveaux défis technologiques 🚀
@@ -29,6 +29,7 @@ Passionné par l'Intelligence Artificielle et le développement full-stack, touj
 
 ### 🔧 Backend
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge)
 ![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
